@@ -1,0 +1,11 @@
+HTTrack3.49-6 launched on Tue, 02 Sep 2025 11:49:31 at http://www.vulnweb.com/
+(winhttrack http://www.vulnweb.com/ -O "/home/kali/websites/sam" -%v )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+
+HTTrack Website Copier/3.49-6 mirror complete in 23 seconds : 17 links scanned, 16 files written (26696 bytes overall) [28183 bytes received at 1225 bytes/sec], 4132 bytes transferred using HTTP compression in 2 files, ratio 35%, 5.6 requests per connection
+(No errors, 0 warnings, 0 messages)
